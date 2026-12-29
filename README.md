@@ -20,3 +20,5 @@ Open http://localhost:3002
 
 Copy `.env.example` to `.env.local` and add a Gmail app password so the
 contact form can send mail to taieba.sanjida@gmail.com.
+
+Live site: https://taieba-portfolio.vercel.app
