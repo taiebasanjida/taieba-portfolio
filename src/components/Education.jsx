@@ -10,24 +10,7 @@ const educationData = [
     title: "BSc (Honours) in Zoology",
     institution: "National University",
     passingYear: "2021",
-    grade: "CGPA: 2.81 / 4.00",
     description: "Completed honours in Zoology, building strong analytical and research skills that now support a career in web development.",
-    position: "right"
-  },
-  {
-    title: "Higher Secondary Certificate (Science)",
-    institution: "Science Group",
-    passingYear: "2017",
-    grade: "GPA: 3.80 / 5.00",
-    description: "Completed higher secondary education with a Science background.",
-    position: "left"
-  },
-  {
-    title: "Secondary School Certificate (Science)",
-    institution: "Science Group",
-    passingYear: "2014",
-    grade: "GPA: 5.00 / 5.00",
-    description: "Completed secondary education in Science with a perfect GPA of 5.00.",
     position: "right"
   }
 ];
@@ -38,7 +21,7 @@ export default function Education() {
       <div className="max-w-7xl mx-auto">
         <SectionHeader
           title="Education"
-          subtitle="My academic journey — from a Science background and Zoology honours to modern web development."
+          subtitle="My academic journey — from Zoology honours to modern web development."
         />
 
         <div className="relative">
@@ -65,9 +48,6 @@ export default function Education() {
                         <span className="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-500 text-xs font-medium">
                           {item.passingYear}
                         </span>
-                        <span className="px-3 py-1 rounded-full bg-secondary/50 border border-border/50 text-muted-foreground text-xs font-medium">
-                          {item.grade}
-                        </span>
                       </div>
                       <h3 className="text-2xl font-bold mb-2">{item.title}</h3>
                       <div className="flex items-center gap-2 text-emerald-500 mb-4">
@@ -90,9 +70,6 @@ export default function Education() {
                       <div className="flex flex-wrap items-center gap-3 mb-4">
                         <span className="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-500 text-xs font-medium">
                           {item.passingYear}
-                        </span>
-                        <span className="px-3 py-1 rounded-full bg-secondary/50 border border-border/50 text-muted-foreground text-xs font-medium">
-                          {item.grade}
                         </span>
                       </div>
                       <h3 className="text-2xl font-bold mb-2">{item.title}</h3>
