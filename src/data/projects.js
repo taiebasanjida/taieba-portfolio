@@ -10,6 +10,10 @@ export const projects = [
     liveLink: "https://loan-link-frontend.netlify.app",
     sourceLink: "https://github.com/taiebasanjida/loan-client",
     serverLink: "https://github.com/taiebasanjida/loan-server",
+    credentials: [
+      { role: "Admin", email: "admin@loanlink.com", password: "Admin1234" },
+      { role: "Manager", email: "manager@example.com", password: "Manager1234" },
+    ],
     images: [
       { src: "/projects/loanlink/1.jpg", alt: "LoanLink microloan platform" },
       { src: "/projects/loanlink/2.jpg", alt: "Saving and growing money with microloans" },
