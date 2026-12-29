@@ -3,7 +3,7 @@ export const projects = [
     title: "LoanLink — Microloan Management System",
     slug: "loanlink",
     description:
-      "A full-stack microloan platform where borrowers apply for loans, managers and admins review applications, and repayments are processed with Stripe.",
+      "A MERN stack microloan platform where borrowers apply for loans, managers and admins review applications, and repayments are processed with Stripe.",
     detailedDescription:
       "LoanLink was built to digitise the microloan workflow: publishing loan products, receiving borrower applications, reviewing and approving them, and tracking repayments in one system. It has three role-based dashboards (borrower, manager and admin), protected APIs with JWT authentication, Stripe payment and repayment intents, user management with role changes and account suspension, and email/Google sign-in. The client and server live in separate repositories and are deployed on Netlify and Vercel/Railway.",
     tech: ["React", "Vite", "React Router", "Tailwind CSS", "Firebase Auth", "Node.js", "Express.js", "MongoDB", "Mongoose", "JWT", "Stripe"],
@@ -32,7 +32,7 @@ export const projects = [
     title: "Taieba Academy — Learn and Teach",
     slug: "taieba-academy",
     description:
-      "A full-stack learning platform where learners discover and enroll in courses, and instructors publish and manage their own courses.",
+      "A MERN stack learning platform where learners discover and enroll in courses, and instructors publish and manage their own courses.",
     detailedDescription:
       "Taieba Academy was built around the idea 'Learn faster. Teach better. Grow together.' Learners can browse and filter courses, view details and enroll, while instructors get a dashboard to add, update and delete their own courses. It uses Firebase authentication (email/password and Google) with protected routes, TanStack React Query for data fetching, and a Node.js/Express/MongoDB REST API with Firebase Admin verification, deployed serverlessly. It also includes dark/light theme, toast feedback, animations and supporting pages such as Blog, Support and Documentation.",
     tech: ["React", "Vite", "React Router", "Tailwind CSS", "Firebase", "TanStack Query", "Axios", "Node.js", "Express.js", "MongoDB", "Mongoose"],

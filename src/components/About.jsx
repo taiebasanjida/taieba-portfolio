@@ -24,7 +24,7 @@ const advancedTech = [
 
 const experiencePoints = [
   "Frontend Intern (React) at ICT Bangladesh, October – December 2025 (Remote)",
-  "Built 6 web projects, including 2 full-stack applications",
+  "Built 6 web projects, including 2 MERN stack applications",
   "Developed LoanLink, a microloan system with borrower/manager/admin roles and Stripe payments",
   "Developed Taieba Academy, a learning platform with learner and instructor dashboards",
   "Integrated REST APIs and public APIs to create dynamic applications",
@@ -47,7 +47,7 @@ export default function About() {
             variants={fadeInLeft}
           >
             <p className="text-lg mb-6">
-              Hi, I&apos;m <span className="bg-secondary px-2 py-1 rounded text-white font-semibold">{profile.name}</span>, a <span className="text-emerald-500 font-bold">Full-Stack Web Developer.</span>
+              Hi, I&apos;m <span className="bg-secondary px-2 py-1 rounded text-white font-semibold">{profile.name}</span>, a <span className="text-emerald-500 font-bold">MERN Stack Web Developer.</span>
             </p>
             <p className="text-muted-foreground mb-10 leading-relaxed">
               With a background in Zoology and a passion for technology, I enjoy building modern and responsive web applications using React, Node.js, Express and MongoDB. I focus on writing clean code, building REST APIs, and creating practical real-world projects — from a microloan management system to an online learning platform.

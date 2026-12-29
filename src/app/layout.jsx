@@ -12,9 +12,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Taieba Sanjida | Full-Stack Web Developer",
+  title: "Taieba Sanjida | MERN Stack Web Developer",
   description:
-    "Portfolio of Taieba Sanjida, a Full-Stack Web Developer building scalable and responsive web applications with React, Node.js, Express and MongoDB.",
+    "Portfolio of Taieba Sanjida, a MERN Stack Web Developer building scalable and responsive web applications with React, Node.js, Express and MongoDB.",
 };
 
 export default function RootLayout({ children }) {

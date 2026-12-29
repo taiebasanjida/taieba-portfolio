@@ -1,6 +1,6 @@
 # Taieba Sanjida — Portfolio
 
-Personal portfolio of **Taieba Sanjida**, Full-Stack Web Developer.
+Personal portfolio of **Taieba Sanjida**, MERN Stack Web Developer.
 Built with Next.js, React, Tailwind CSS and Framer Motion, based on the same
 design as the `portfolio` project in this workspace.
 

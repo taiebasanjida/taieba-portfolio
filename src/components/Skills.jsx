@@ -49,7 +49,7 @@ const skillCategories = [
 
 const stats = [
   { label: "Core Technologies", value: "10+" },
-  { label: "Full-Stack Projects", value: "2" },
+  { label: "MERN Stack Projects", value: "2" },
   { label: "Projects Built", value: "6" },
 ];
 

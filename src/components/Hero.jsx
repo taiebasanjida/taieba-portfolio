@@ -42,7 +42,7 @@ export default function Hero() {
             <span className="text-gradient">{profile.name}</span>
           </motion.h1>
           <motion.p variants={staggerItem} className="text-xl lg:text-2xl font-semibold text-emerald-500 mb-2">
-            Full-Stack Web Developer
+            MERN Stack Web Developer
           </motion.p>
           <motion.p variants={staggerItem} className="text-lg lg:text-xl text-muted-foreground mb-8">
             Building Scalable and Responsive Web Applications.
